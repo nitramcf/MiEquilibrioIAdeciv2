@@ -1,1 +1,9 @@
 
+{
+  "isBaseRuleset": false,
+  "constants": {
+    "minimalCityDistance": 4,
+    "naturalWonderCountMultiplier": 0.1,
+    "naturalWonderCountAddedConstant": 3
+  }
+}
